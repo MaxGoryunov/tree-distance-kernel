@@ -486,3 +486,5 @@ def _to_ohe(y: np.ndarray, classes: np.ndarray) -> np.ndarray:
     for idx, cls in enumerate(classes):
         ohe[y == cls, idx] = 1.0
     return ohe
+
+
